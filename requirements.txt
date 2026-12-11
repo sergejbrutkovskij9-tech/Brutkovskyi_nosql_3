@@ -1,0 +1,6 @@
+neo4j
+python-dotenv
+pandas
+matplotlib
+networkx
+scipy

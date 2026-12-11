@@ -1,0 +1,6 @@
+.env
+.venv/
+ml-1m/
+*.dat
+*.zip
+__pycache__/
